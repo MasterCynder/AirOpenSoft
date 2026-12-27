@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><!-- Created by Artisteer v4.1.0.59782 -->
+    <meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="shadowbox/shadowbox.css"/>
+	<script type="text/javascript" src="shadowbox/shadowbox.js"></script>
+	<script type="text/javascript">
+		Shadowbox.init();
+	</script>
+    <meta name="viewport" content="initial-scale = 1.0, maximum-scale = 1.0, user-scalable = no, width = device-width">
+	<link rel="icon" type="image/png" href="images/ico_site.png"/>
+    <!--[if lt IE 9]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <link rel="stylesheet" href="style.css" media="screen">
+    <!--[if lte IE 7]><link rel="stylesheet" href="style.ie7.css" media="screen" /><![endif]-->
+    <link rel="stylesheet" href="style.responsive.css" media="all">
+
+
+    <script src="jquery.js"></script>
+    <script src="script.js"></script>
+    <script src="script.responsive.js"></script>
+
+	<title>Air Open Soft</title><meta name="Description" content="Site de réalisation de materiel d'airsoft 100% Open Source"/><meta name="Keywords" content="airopensoft, air open soft, air-open-soft, airsoft, softair, équipement, matériel, romeo-soft, romeosoft, romeo soft, open source, opensource, open-source, diy, arduino, electronique, bombe"/></head>
+<body>
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&appId=155309437860432&version=v2.0";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+<div id="art-main">
+<header class="art-header">
+
+
+    <div class="art-shapes">
+<div class="art-object0" data-left="0%"></div>
+
+            </div>
+<h1 class="art-headline" data-left="97.97%">
+    <a href="index.php%3Fp=bombe-factice.html#">Equipement D'airsoft</a>
+</h1>
+<h2 class="art-slogan" data-left="100%">Open SOURCE</h2>
+
+
+
+
+<nav class="art-nav">
+    <ul class="art-hmenu">
+		<li>
+			<a href="index.php%3Fp=accueil.html" class="">Accueil</a>
+		</li>
+		<!--<li>
+			<a href="index.php?p=bombe-factice" class="">Bombe Factice</a>
+		</li>
+		<li>
+			<a href="index.php?p=station-de-capture" class="">Station de capture</a>
+		</li>-->
+		<li>
+			<a href="https://www.soft-r.fr/phpBB3">Forum</a>
+		</li>
+		<li>
+			<a href="index.php%3Fp=contact.html" class="">Contact</a>
+		</li>
+	</ul> 
+</nav>
+
+                    
+</header>
+<div class="art-sheet clearfix">
+            <div class="art-layout-wrapper">
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-content">
+							<article class="art-post art-article">
+                               <h3>Etat d'avancement du projet :</h3><br/>
+<div class="advanceWrap">	<div class="advanceMask"></div>	<div class="advance" style="width: 100%; text-align:center;">100%</div></div><br/>
+<p>Le concept de ce projet est caractérisé par la réalisation d’une bombe factice d’airsoft open source permettant d’être facilement customisé et amélioré par les utilisateurs. Elle est composée d’un module de base et d’une infinité de différents modules permettant de désamorcer, faire exploser, alerter, etc.<br/>
+Le but du projet est de permettre à chacun de modifier/améliorer la bombe, créer son propre module, etc. selon son imagination.
+</p>
+<br/>
+<h3>Le module de base :</h3><br/>
+<p>
+Le module de base est articulé autour d’un microcontrôleur Arduino qui accueille le programme de la bombe. Il est également composé d’un afficheur LCD pour afficher le compte à rebours et les informations de paramètres et d’états de la bombe. Un clavier numérique permet d’amorcer et désamorcer la bombe par code, et enfin une sirène permet d’informer du déclenchement de la bombe. C’est le strict minimum pour une bombe factice.<br/>
+Le microcontrôleur Arduino a été choisi pour sa facilité d’utilisation et la grande communauté d’utilisateurs sur ce matériel. Munis d’un port USB, il permettra à chacun de le mettre à jour à tout moment. Le code de la bombe étant open source, chacun pourra améliorer la bombe et surtout proposer à tous les utilisateurs ses améliorations.<br/>
+Le module principal permet le branchement de nombreux modules optionnels :
+</p>
+<p>
+<ul>
+	<li>
+		1.	Les modules de déclenchements :<br/>
+		Les modules de déclenchements sont des modules qui, si déclenchés, font exploser la bombe. Par exemple un capteur de choc, de pression, d’inclinaison, par téléphone portable, talkie-walkie, télécommande dite de « l’homme mort », etc.<br/>
+		Ces modules se branchent en chaine les uns aux autres en partant de la bombe ce qui permet de cumuler autant de module que l’on veut.<br/>
+		<br/>
+	</li>
+	<li>
+		2.	Les modules de désamorçage :<br/>
+		Les modules de désamorçages permettent de désamorcer la bombe. Par exemple un interrupteur à clé, un bouton poussoir à maintenir 5 secondes, un port USB, etc.<br/>
+		Tout comme les modules de déclenchements, les modules de désamorçages peuvent se cumuler en les branchant les uns aux autres. En revanche, ici nous aurons deux types de chainage. Le chainage série, appelé aussi « ET » et le chainage dérivation « OU » (Concept de programmation qu’aurons compris nos amis développeurs). Chaque module pourra se brancher à un autre module en série ou en dérivation (chaque module possède une prise de branchement « ET » et une prise de branchement « OU »). Ainsi on pourra par exemple configurer la bombe pour qu’elle se désamorce avec une clé OU en appuyant sur un bouton pendant 5 secondes ET en appuyant sur un second bouton pendant 5 secondes. Les chainages les plus fous sont possibles selon le scénario.<br/>
+		<br/>
+		On pourra cumuler en un seul module un système de désamorçage et un système de déclenchement.<br/>
+		Par exemple un module avec fil à couper (un fil permet de désamorcer, les autres déclenches la bombe).<br/>
+		<br/>
+	</li>
+	<li>
+		3.	Les modules d’alertes :<br/>
+		Les modules d’alertes sont des modules qui permettent de prévenir lors de l’explosion de la bombe.<br/>
+		Par exemple une sirène, un gyrophare, un fumigène, etc.<br/>
+		Ici aussi, on pourra cumuler autant de modules que l’on veut en les branchant en chaines à la bombe.<br/>
+		<br/>
+	</li>
+	<li>
+		4.	Les modules de fonctionnalités complémentaires :<br/>
+		Ici nous aurons des modules légèrement plus complexe que les autres permettant de communiquer avec le microcontrôleur. Par exemple d’émettre sur une onde radio différentes informations de l’état de la bombe tels que « Bombe amorcé », « Bombe désamorcé », « La bombe a explosé » , « 10 minutes restantes », « 5 minutes restantes », etc. Les joueurs seraient directement informés par talkie-walkie.<br/>
+		Les modules ont été étudiés pour permettre à tous de créer son propre module facilement et de le rendre compatible avec tous les autres modules des autres utilisateurs. Hormis les modules de fonctionnalités complémentaires, qui sont un peu plus spécifique, les autres modules ne nécessitent aucune modification du code du microcontrôleur. Le but étant encore une fois le même, ouvrir la conception et l’amélioration au plus grand nombre d’utilisateur tout en diminuant au maximum les connaissances techniques requises.<br/>
+		<br/>
+	</li>
+</ul>
+</p>
+<p>
+	La bombe :
+</p>
+<div width="100%" style="text-align:center;">
+	<iframe width="560" height="315" src="https://www.youtube.com/embed/WUzymvsA0I0" frameborder="0" allowfullscreen></iframe>
+</div>
+<br/>
+<p>
+	Avancé de la bombe + Module talki-walki :
+</p>
+<div width="100%" style="text-align:center;">
+	<iframe width="560" height="315" src="https://www.youtube.com/embed/19Hz41dD89s" frameborder="0" allowfullscreen></iframe>
+</div>
+<br/>
+<p>Je vous conseil de télécharger la dernière version des plans et du code car j'avais fait quelques erreurs dans les anciennes versions.<br/>
+<br/>
+Egalement, n'hesitez pas à ouvrir le schéma electronique avec Fritzing pour obtenir des indications sur certains elements qui sont mal représenté sur l'image (en cliquant sur l'élément)</br>
+<br/>
+Si jamais votre keypad ne renvoi pas les bons chiffres sur l'écran, c'est que vous avez probablement un keypad relié différement de celui de ce schéma.<br/>
+Il suffit de décommenter dans le code 2 lignes indiqués (lignes 45 et 46) pour en commenter deux autres (lignes 49 et 50)(on commente en rajoutant "//" au début de la ligne de code et on décommente en enlevant ces "//").<br/>
+<br/>
+Si la bombe affiche immédiatement "BOMBE DEFUSED" ou "BOMBE EXPLODED", c'est que vous n'avez pas correctement branché les pins 2, 3, 4, 5 de l'arduino à la masse (-) en passant par une résistance de valeur comprise entre 5Kohm et 8Kohm comme indiqué sur le schéma.<br/>
+Pour la petite explication, les pins du arduino attendent un signal par ces pins pour savoir si la bombe a été désamorcée ou explosée. Or ils sont extrémement sensible, tellement sensible que le moindre champs electromagnetique parasite (émis par l'arduino lui même ou un autre apareil) le déclenche. Même le corps humains à une certaine distance créé des perturbations qui peuvent le déclencher.<br/>
+Donc pour éviter d'être déclenché par les parasites, on se sert d'une résistance pour baisser la tolérance de detection du pin de l'arduino. Les parasites ne seront plus assez fort pour déclencher le signal d'explosion ou de désamorçage.<br/>
+</p>
+<br/>
+<p style="text-align:center;">
+	<a href="tuto/bombe-factice/images/photo_1.jpg" rel="shadowbox[realisations]"><img width="200" src="tuto/bombe-factice/images/photo_1.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_2.jpg" rel="shadowbox[realisations]"><img width="200" src="tuto/bombe-factice/images/photo_2.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_3.jpg" rel="shadowbox[realisations]"><img width="200" src="tuto/bombe-factice/images/photo_3.jpg" alt="Image" /></a>
+</p>
+<br/>
+<br/>
+<p>
+Impression de la bombe et des modules en cours...<br/>
+<br/>
+Version demi-couvercle :<br/>
+</p>
+<p style="text-align:center;">
+	<a href="tuto/bombe-factice/images/photo_4.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_4_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_5.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_5_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_6.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_6_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_7.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_7_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_8.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_8_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_9.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_9_mini.jpg" alt="Image" /></a>
+</p>
+<br/><br/>
+<p>
+Version couvercle rond:<br/>
+</p>
+<p style="text-align:center;">
+	<a href="tuto/bombe-factice/images/photo_10.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_10_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_11.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_11_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_12.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_12_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_13.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_13_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_14.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_14_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_15.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_15_mini.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice/images/photo_16.jpg" rel="shadowbox[Impression3D]"><img width="200" src="tuto/bombe-factice/images/photo_16_mini.jpg" alt="Image" /></a>
+</p>
+<br/>
+<p>Schéma électronique de la bombe factice (module bombe uniquement) :</p>
+<img src="tuto/bombe-factice/images/Schema_bombe_bb_mini.png"/>
+<br/>
+<p>Matériel nécessaire :<br/>
+<ul>
+ <li><a href="http://store.arduino.cc/product/A000066" target="_blank">1 Arduino Uno (n'oubliez pas le cable usb pour le programmer)</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=arduino+uno+pcb&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xarduino+uno+pcb+board.TRS0&_nkw=arduino+uno+pcb+board&ghostText=&_sacat=0" target="_blank">Une carte shield</a> avec <a href="http://www.ebay.com/sch/sis.html?_kw=2x6pin+4x8pin+2x10pin+Single+Row+Header+Socket+Connector+Kit%2C+for+Arduino+DIY&_id=201082839266" target="_blank">ses fiches de connection</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2054436.m570.l1313.TR0.TRC2.A0.H0.Xbreadboard.TRS5&_nkw=breadboard&ghostText=&_sacat=0" target="_blank">Des BreadBoards pour tester le montage avant de souder</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=keypad+3x4&_from=R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xkeypad+3x4+membrane.TRS0&_nkw=keypad+3x4+membrane&ghostText=&_sacat=0" target="_blank">1 Keypad 3x4 touches</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=lcd+screen+16x2&_from=R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=m570.l1313&_nkw=lcd+screen+1602&_sacat=0" target="_blank">1 Ecran LCD 16x2</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=lcd+screen+1602&_from=R40|R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.A0.H0.X5v+buzzer.TRS1&_nkw=5v+buzzer&ghostText=&_sacat=0" target="_blank">1 Buzzer 5V</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xvariable+resistor.TRS0&_nkw=variable+resistor&ghostText=&_sacat=0" target="_blank">1 Resistance réglable de 100kOhm (pour le contraste de l'écran)</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=6%2C8kohm&_from=R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.TRS0&_nkw=6.8kohm&ghostText=&_sacat=0" target="_blank">4 résistances (entre 5Kohm et 8Kohm chacune environ)</a></li>
+ <li><a href="http://evola.fr/en/connectors/496-Connecteur-3-pins-90deg-Pack-10.html" target="_blank">2 prises JST 3pin 2.54mm</a></li>
+ <li><a href="http://evola.fr/en/connectors/225-Grove-4-Pin-connector-90deg-10pc-Pack.html" target="_blank">3 prise JST 4pin 2.54mm</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=Conwire+arduino+male+male&_from=R40|R40|R40|R40|R40|R40|R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313&_nkw=wire+arduino+male+male&_sacat=0" target="_blank">Fils electrique male-male</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=wire+arduino+male+male&_from=R40|R40|R40|R40|R40|R40|R40|R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xwire+arduino+male+female.TRS1&_nkw=wire+arduino+male+female&ghostText=&_sacat=0" target="_blank">Fils electrique male-femelle</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_from=R40&ghostText=&_sacat=0&_nkw=siren+12v&_sop=15" target="_blank">1 sirene 12v</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=mini+relay+5v+power&_sop=15&_from=R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xmini+relay+srd-5vdc-sl-c.TRS0&_nkw=mini+relay+srd-5vdc-sl-c&ghostText=&_sacat=0" target="_blank">1 relay 5v</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=10a+fuse+support+socket&_sop=15&_from=R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.X10a+fuse+socket.TRS0&_nkw=10a+fuse+socket&ghostText=&_sacat=0" target="_blank">1 fusible 10A avec son porte fusible</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_sacat=0&_sop=15&_nkw=ignition+key+switch&_frs=1" target="_blank">1 intérrupteur à cléf</a></li>
+ <li><a href="http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=lipo+11.1v&_sop=12" target="_blank">1 batterie 12V (9v peut suffire, mais 12v est l'idéal)</a></li>
+ <li>Fer à souder + etain</li>
+ <li><a href="http://www.ebay.com/sch/i.html?_odkw=UL+1007+26AWG&_from=R40|R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XUL+1007+26AWG+electronic+wire&_nkw=UL+1007+26AWG+electronic+wire&_sacat=0" target="_blank">Du fil electrique à souder</a></li>
+</ul>
+ <br/>
+<div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice/data/bomb_project4_objet.ino" method="POST">		<input type="hidden" id="file_tuto/bombe-factice/data/bomb_project4_objet.ino" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/bomb_project4_objet.ino').value='tuto/bombe-factice/data/bomb_project4_objet.ino'; document.getElementById('form_tuto/bombe-factice/data/bomb_project4_objet.ino').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-ino.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/bomb_project4_objet.ino').value='tuto/bombe-factice/data/bomb_project4_objet.ino'; document.getElementById('form_tuto/bombe-factice/data/bomb_project4_objet.ino').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Code Bombe factice</span>&nbsp;<span style="font-size:10px; color:#999999;">Source Arduino (Le code source est basé sur <a href="http://www.instructables.com/id/Arduino-defuseable-bomb-perfect-for-airsoft-games-/">un autre projet</a> réalisé par <a href="http://www.instructables.com/member/MaltheF/">Malthe Falkenstjerne</a>)</span>		<span>10.31 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">24/06/2015 23H26</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice/data/libraries.rar" method="POST">		<input type="hidden" id="file_tuto/bombe-factice/data/libraries.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/libraries.rar').value='tuto/bombe-factice/data/libraries.rar'; document.getElementById('form_tuto/bombe-factice/data/libraries.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/libraries.rar').value='tuto/bombe-factice/data/libraries.rar'; document.getElementById('form_tuto/bombe-factice/data/libraries.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Library (bibliothèques)</span>&nbsp;<span style="font-size:10px; color:#999999;">Fichiers .h et .cpp indispensables (Attention la bibliothèque Timer.h est différente de celle du Web, c'est une biblio faite maison)</span>		<span>25.95 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">13/02/2015 13H24</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar" method="POST">		<input type="hidden" id="file_tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar').value='tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar'; document.getElementById('form_tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar').value='tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar'; document.getElementById('form_tuto/bombe-factice/data/Bombe_Cylindre_Solidworks.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Plan 3D de la bombe factice (Source pour modifications)</span>&nbsp;<span style="font-size:10px; color:#999999;">SolidWorks (2014)</span>		<span>1.41 Mo</span>		<br/>		<span style="font-size:10px; color:#999999;">24/09/2015 15H00</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice/data/Bombe_Cylindre_STL.rar" method="POST">		<input type="hidden" id="file_tuto/bombe-factice/data/Bombe_Cylindre_STL.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Bombe_Cylindre_STL.rar').value='tuto/bombe-factice/data/Bombe_Cylindre_STL.rar'; document.getElementById('form_tuto/bombe-factice/data/Bombe_Cylindre_STL.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Bombe_Cylindre_STL.rar').value='tuto/bombe-factice/data/Bombe_Cylindre_STL.rar'; document.getElementById('form_tuto/bombe-factice/data/Bombe_Cylindre_STL.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Plan 3D de la bombe factice (Imprimable avec une imprimante 3D)</span>&nbsp;<span style="font-size:10px; color:#999999;">Fichiers STL</span>		<span>291.94 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">24/09/2015 14H59</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice/data/Schema_bombe_bb.png" method="POST">		<input type="hidden" id="file_tuto/bombe-factice/data/Schema_bombe_bb.png" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Schema_bombe_bb.png').value='tuto/bombe-factice/data/Schema_bombe_bb.png'; document.getElementById('form_tuto/bombe-factice/data/Schema_bombe_bb.png').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-png.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Schema_bombe_bb.png').value='tuto/bombe-factice/data/Schema_bombe_bb.png'; document.getElementById('form_tuto/bombe-factice/data/Schema_bombe_bb.png').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Schéma électronique</span>&nbsp;<span style="font-size:10px; color:#999999;">(Image PNG)</span>		<span>632.24 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">21/05/2016 20H12</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice/data/Schema_bombe.fzz" method="POST">		<input type="hidden" id="file_tuto/bombe-factice/data/Schema_bombe.fzz" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Schema_bombe.fzz').value='tuto/bombe-factice/data/Schema_bombe.fzz'; document.getElementById('form_tuto/bombe-factice/data/Schema_bombe.fzz').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-fzz.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice/data/Schema_bombe.fzz').value='tuto/bombe-factice/data/Schema_bombe.fzz'; document.getElementById('form_tuto/bombe-factice/data/Schema_bombe.fzz').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Schéma électronique</span>&nbsp;<span style="font-size:10px; color:#999999;">(Nécessite <a href='http://fritzing.org/home/'>Fritzing</a> pour l'ouvrir)</span>		<span>35.92 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">12/03/2015 22H19</span>	</form></div><br/>
+<div class="fb-comments" data-href="http://www.soft-r.fr/index.php?p=bombe-factice" data-width="870" data-numposts="5" data-colorscheme="light"></div>							</article>
+						</div>
+                    </div>
+                </div>
+            </div>
+    </div>
+<footer class="art-footer">
+  <div class="art-footer-inner">
+<div style="position:relative;display:inline-block;padding-left:50px;padding-right:50px"><p><a href="index.php%3Fp=accueil.html">Accueil</a>|<a href="index.php%3Fp=bombe-factice.html#">Qui somme nous</a>|<a href="index.php%3Fp=contact.html">Nous contacter</a></p><p><br>L'équipement d'airsoft open source</p><br></div>
+    <p class="art-page-footer">
+        <span id="art-footnote-links">Concept proposé par l'équipe <a href="http://www.romeo-soft.fr/" target="_blank">Romeo-Soft</a></span>
+    </p>
+  </div>
+</footer>
+
+</div>
+
+
+</body></html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><!-- Created by Artisteer v4.1.0.59782 -->
+    <meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="shadowbox/shadowbox.css"/>
+	<script type="text/javascript" src="shadowbox/shadowbox.js"></script>
+	<script type="text/javascript">
+		Shadowbox.init();
+	</script>
+    <meta name="viewport" content="initial-scale = 1.0, maximum-scale = 1.0, user-scalable = no, width = device-width">
+	<link rel="icon" type="image/png" href="images/ico_site.png"/>
+    <!--[if lt IE 9]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <link rel="stylesheet" href="style.css" media="screen">
+    <!--[if lte IE 7]><link rel="stylesheet" href="style.ie7.css" media="screen" /><![endif]-->
+    <link rel="stylesheet" href="style.responsive.css" media="all">
+
+
+    <script src="jquery.js"></script>
+    <script src="script.js"></script>
+    <script src="script.responsive.js"></script>
+
+	<title>Air Open Soft</title><meta name="Description" content="Site de réalisation de materiel d'airsoft 100% Open Source"/><meta name="Keywords" content="airopensoft, air open soft, air-open-soft, airsoft, softair, équipement, matériel, romeo-soft, romeosoft, romeo soft, open source, opensource, open-source, diy, arduino, electronique, bombe"/></head>
+<body>
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&appId=155309437860432&version=v2.0";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+<div id="art-main">
+<header class="art-header">
+
+
+    <div class="art-shapes">
+<div class="art-object0" data-left="0%"></div>
+
+            </div>
+<h1 class="art-headline" data-left="97.97%">
+    <a href="index.php%3Fp=bombe-factice_module-bouton-timer.html#">Equipement D'airsoft</a>
+</h1>
+<h2 class="art-slogan" data-left="100%">Open SOURCE</h2>
+
+
+
+
+<nav class="art-nav">
+    <ul class="art-hmenu">
+		<li>
+			<a href="index.php%3Fp=accueil.html" class="">Accueil</a>
+		</li>
+		<!--<li>
+			<a href="index.php?p=bombe-factice" class="">Bombe Factice</a>
+		</li>
+		<li>
+			<a href="index.php?p=station-de-capture" class="">Station de capture</a>
+		</li>-->
+		<li>
+			<a href="https://www.soft-r.fr/phpBB3">Forum</a>
+		</li>
+		<li>
+			<a href="index.php%3Fp=contact.html" class="">Contact</a>
+		</li>
+	</ul> 
+</nav>
+
+                    
+</header>
+<div class="art-sheet clearfix">
+            <div class="art-layout-wrapper">
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-content">
+							<article class="art-post art-article">
+                               <h3>Etat d'avancement du projet :</h3><br/>
+<div class="advanceWrap">	<div class="advanceMask"></div>	<div class="advance" style="width: 100%; text-align:center;">100%</div></div><br/>
+
+<h3>Module Bouton Timer :</h3><br/>
+<p>
+Module de désamorçage<br/>
+<br/>
+Ce module permet de désamorcer la bombe en pressant le bouton pendant 6 secondes continues.<br/>
+Si le bouton poussoir est relaché avant la fin des 6 secondes, le temps est remis à zéro.<br/>
+<ul>
+ <li>"La bombe a été posée"</li>
+ <li>"La bombe a été désamorcée"</li>
+ <li>"La bombe a explosée"</li>
+ <li>"La bombe explose dans 10 minutes"</li>
+ <li>"La bombe explose dans 5 minutes"</li>
+ <li>"La bombe explose dans 2 minutes"</li>
+ <li>Etc.</li>
+</ul>
+Ainsi, tous les joueurs sont au courant de l'état de la partie en direct.<br/>
+
+</p>
+<p>
+Matériel nécessaire :<br/>
+<ul>
+	<li>1 BreadBoard</li>
+	<li>1 PIC 16F84 (n'importe quel type de microcontrolleur fera l'affaire, personnellement je n'avais que ça sous la main)</li>
+	<li>1 socket pour puce 18 pin</li>
+	<li>1 quartz 4MHz</li>
+	<li>2 condensateurs 27pF</li>
+	<li>2 résistance 6.8Kohm</li>
+	<li>1 bouton pressoir</li>
+	<li>Du fil éléctrique pour souder</li>
+	<li>3 socket jst 3 pin</li>
+	<li>1 fer à souder</li>
+	<li>De l'étain</li>
+	<li>1 programmateur de PIC</li>
+</ul>
+</p>
+<p>
+	Dans un premier temps vous devrez programmer le microcontrolleur PIC 16F84. Un programmateur est nécessaire.
+	Je vous conseille <a href="http://www.abcelectronique.com/bigonoff/contribution.php?par=9a8f3&red=loadpart1.php" target="_blank">le tutoriel de bigonoff</a> pour apprendre comment programmer les pics
+	Le PIC 16F84 peut être remplacé par n'importe quel microcontrolleur, il faudra cependant adapter le code.<br/>
+	Vous pouvez- par exemple utiliser un ATMEGA 328P-PU (de l'arduino uno) si vous n'avez pas de programmateur de PIC. Par contre, il faudra refaire le programme et changer le schéma de cablage, etc...<br/>
+<br/>
+</p>
+<br/>
+<p style="text-align:center;">
+	<a href="tuto/bombe-factice_module-bouton-timer/images/photo_1.jpg" rel="shadowbox[realisations]"><img width="200" src="tuto/bombe-factice_module-bouton-timer/images/photo_1.jpg" alt="Image" /></a>
+	<a href="tuto/bombe-factice_module-bouton-timer/images/photo_2.jpg" rel="shadowbox[realisations]"><img width="200" src="tuto/bombe-factice_module-bouton-timer/images/photo_2.jpg" alt="Image" /></a>
+</p>
+<br/>
+<p>Schéma électronique :</p>
+<p style="text-align:center;">
+	<img src="tuto/bombe-factice_module-bouton-timer/images/schema.png"/>
+</p>
+<br/>
+<div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar" method="POST">		<input type="hidden" id="file_tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar').value='tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar').value='tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/BoutonBombe.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Code Module Bouton Timer</span>&nbsp;<span style="font-size:10px; color:#999999;">Source MPLab</span>		<span>12.57 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">13/02/2015 13H26</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip" method="POST">		<input type="hidden" id="file_tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip').value='tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-zip.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip').value='tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/MPLAB_IDE_8_92.zip').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> MPLAB IDE ver8.92</span>&nbsp;<span style="font-size:10px; color:#999999;">Logiciel de programmation pour les PIC</span>		<span>110.93 Mo</span>		<br/>		<span style="font-size:10px; color:#999999;">13/02/2015 13H45</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip" method="POST">		<input type="hidden" id="file_tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip').value='tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-zip.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip').value='tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/MicroPro.zip').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> MicroPro</span>&nbsp;<span style="font-size:10px; color:#999999;">Logiciel de téléversement pour les PIC</span>		<span>3.09 Mo</span>		<br/>		<span style="font-size:10px; color:#999999;">13/02/2015 13H27</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar" method="POST">		<input type="hidden" id="file_tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar').value='tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar').value='tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/TutoPic.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Tutoriel de programmation des PICs</span>&nbsp;<span style="font-size:10px; color:#999999;">Tutoriel réalisé par <a href='http://www.abcelectronique.com/bigonoff/' target='_blank'>Bigonoff</a></span>		<span>2.72 Mo</span>		<br/>		<span style="font-size:10px; color:#999999;">13/02/2015 13H27</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz" method="POST">		<input type="hidden" id="file_tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz').value='tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-fzz.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz').value='tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/timer-button.fzz').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Schéma électronique</span>&nbsp;<span style="font-size:10px; color:#999999;">(Nécessite <a href='http://fritzing.org/home/'>Fritzing</a> pour l'ouvrir)</span>		<span>9 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">13/02/2015 13H27</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar" method="POST">		<input type="hidden" id="file_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar').value='tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar').value='tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_Solidworks.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Plan 3D du module bouton timer (Source pour modifications)</span>&nbsp;<span style="font-size:10px; color:#999999;">SolidWorks (2014)</span>		<span>521.08 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">24/09/2015 15H07</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar" method="POST">		<input type="hidden" id="file_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar').value='tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar').value='tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar'; document.getElementById('form_tuto/bombe-factice_module-bouton-timer/data/Module_bouton_pour_bombe_factice_STL.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Plan 3D du module bouton timer (Imprimable avec une imprimante 3D)</span>&nbsp;<span style="font-size:10px; color:#999999;">Fichiers STL</span>		<span>119.41 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">24/09/2015 15H07</span>	</form></div><br/>
+<div class="fb-comments" data-href="http://www.soft-r.fr/index.php?p=bombe-factice_module-bouton-timer" data-width="870" data-numposts="5" data-colorscheme="light"></div>							</article>
+						</div>
+                    </div>
+                </div>
+            </div>
+    </div>
+<footer class="art-footer">
+  <div class="art-footer-inner">
+<div style="position:relative;display:inline-block;padding-left:50px;padding-right:50px"><p><a href="index.php%3Fp=accueil.html">Accueil</a>|<a href="index.php%3Fp=bombe-factice_module-bouton-timer.html#">Qui somme nous</a>|<a href="index.php%3Fp=contact.html">Nous contacter</a></p><p><br>L'équipement d'airsoft open source</p><br></div>
+    <p class="art-page-footer">
+        <span id="art-footnote-links">Concept proposé par l'équipe <a href="http://www.romeo-soft.fr/" target="_blank">Romeo-Soft</a></span>
+    </p>
+  </div>
+</footer>
+
+</div>
+
+
+</body></html>

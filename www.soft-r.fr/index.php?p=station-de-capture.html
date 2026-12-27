@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><!-- Created by Artisteer v4.1.0.59782 -->
+    <meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="shadowbox/shadowbox.css"/>
+	<script type="text/javascript" src="shadowbox/shadowbox.js"></script>
+	<script type="text/javascript">
+		Shadowbox.init();
+	</script>
+    <meta name="viewport" content="initial-scale = 1.0, maximum-scale = 1.0, user-scalable = no, width = device-width">
+	<link rel="icon" type="image/png" href="images/ico_site.png"/>
+    <!--[if lt IE 9]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <link rel="stylesheet" href="style.css" media="screen">
+    <!--[if lte IE 7]><link rel="stylesheet" href="style.ie7.css" media="screen" /><![endif]-->
+    <link rel="stylesheet" href="style.responsive.css" media="all">
+
+
+    <script src="jquery.js"></script>
+    <script src="script.js"></script>
+    <script src="script.responsive.js"></script>
+
+	<title>Air Open Soft</title><meta name="Description" content="Site de réalisation de materiel d'airsoft 100% Open Source"/><meta name="Keywords" content="airopensoft, air open soft, air-open-soft, airsoft, softair, équipement, matériel, romeo-soft, romeosoft, romeo soft, open source, opensource, open-source, diy, arduino, electronique, bombe"/></head>
+<body>
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&appId=155309437860432&version=v2.0";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+<div id="art-main">
+<header class="art-header">
+
+
+    <div class="art-shapes">
+<div class="art-object0" data-left="0%"></div>
+
+            </div>
+<h1 class="art-headline" data-left="97.97%">
+    <a href="index.php%3Fp=station-de-capture.html#">Equipement D'airsoft</a>
+</h1>
+<h2 class="art-slogan" data-left="100%">Open SOURCE</h2>
+
+
+
+
+<nav class="art-nav">
+    <ul class="art-hmenu">
+		<li>
+			<a href="index.php%3Fp=accueil.html" class="">Accueil</a>
+		</li>
+		<!--<li>
+			<a href="index.php?p=bombe-factice" class="">Bombe Factice</a>
+		</li>
+		<li>
+			<a href="index.php?p=station-de-capture" class="">Station de capture</a>
+		</li>-->
+		<li>
+			<a href="https://www.soft-r.fr/phpBB3">Forum</a>
+		</li>
+		<li>
+			<a href="index.php%3Fp=contact.html" class="">Contact</a>
+		</li>
+	</ul> 
+</nav>
+
+                    
+</header>
+<div class="art-sheet clearfix">
+            <div class="art-layout-wrapper">
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-content">
+							<article class="art-post art-article">
+                               <h3>Etat d'avancement du projet :</h3><br/>
+<div class="advanceWrap">	<div class="advanceMask"></div>	<div class="advance" style="width: 75%; text-align:center;">75%</div></div><br/>
+<h3>Le scénario</h3><br/>
+<p>L’idée de départ était de pouvoir recréer le scénario « Domination » présent dans certains jeux tels que Call of duty. Des zones doivent êtres capturées par les équipes et conservées un maximum de temps. Le temps de capture de chaque zone est comptabilisé pour chaque équipe. L’équipe qui a conservé un maximum de zone pendant un maximum de temps remporte la partie.</p>
+<br/>
+<h3>La station de capture</h3><br/>
+<p>Ce projet est défini par la réalisation d’une station de capture pour l’airsoft. La station est articulée autour d’un microcontrôleur Arduino. Il est également composé d’un clavier permettant les réglages de la station. D’un écran LCD affichant les différentes informations. D’une sirène informant les joueurs des différents évènements de la station et d’un gyrophare RGB informant de l’état de la station.</p>
+<br/>
+<p>Le microcontrôleur Arduino a été choisi pour sa facilité d’utilisation et la grande communauté d’utilisateurs sur ce matériel. Munis d’un port USB, il permettra à chacun de le mettre à jour à tout moment. Le code de la station étant open source, chacun pourra améliorer la station de capture et surtout proposer à tous les utilisateurs ses améliorations.</p>
+<br/>
+<p>En début de partie, la station de capture est « neutre » c’est-à-dire qu’elle n’est capturée par aucune équipe. Dès qu’une équipe capture la station, la station s'illumine de la couleur de l’équipe qui a capturé la station. Le temps de capture pour cette équipe est chronométré jusqu’à la capture de la station par une autre équipe. Dès lors, la station change de couleur pour adopter celle de l’équipe qui vient d’effectuer la capture. Le chronomètre de l’ancienne équipe est mis en pause, et celui de la nouvelle équipe démarre.<br/>
+Un module optionnel branché sur la station de capture permettra d’informer par talkie-walkie des évènements. Un message tel que « La station alpha/bravo/… a été capturée par l’équipe rouge/bleu/... » serait diffusé sur une fréquence prédéfinie. Les messages seraient changeables par chaque propriétaire de la station pour coller au plus près du scénario (langue, accent, bruitage, etc.). Egalement l’utilisateur pourra définir le nom de chaque station et le nom de chaque équipe sous forme de fichier audio.<br/>
+Nous obtiendrons donc par exemple un message tel que : « La station bunker a été capturée par l’équipe romeo-soft. »
+</p>
+<br/>
+<h3>En parallèle, deux modes de captures sont disponnibles :</h3>
+<ul>
+	<li>
+		1.	Capture au clavier sur la station : <br/>
+		La capture de la base se fait ici directement sur la station via le clavier.<br/>
+		La capture d’une zone nécessite un temps prédéfini dans la station de capture.<br/>
+		Par exemple, si un temps de capture de 30 secondes a été configuré, un joueur devra garder son doigt appuyé sur le bouton de son équipe pendant 30 secondes pour capturer la base.<br/>
+	</li>
+	<li>
+		<br/>
+		2.	Les modules individuel :<br/>
+		Ici, chaque joueur possède un module individuel qu’il garde sur lui durant toute la partie. Chaque module individuel sera le plus compact possible afin de pouvoir être accroché à la ceinture, passant molle, glissé dans une poche, etc. avec un minimum de gêne du joueur. La capture d’une zone se fait sans fil. Dès qu’un joueur s’approche à une certaine distance de la station de capture (quelques mètres), la capture de la station s’initialise d’elle-même. De la même façon que la capture avec le clavier, les modules individuels sont soumis au temps de capture.<br/>
+		Le temps de capture est divisé par le nombre de joueur d’une même équipe capturant la base.<br/>
+		Par exemple, pour un temps de capture de 30 secondes, si deux joueurs « rouge » sont a proximité de la station, le temps de capture sera de 15 secondes.<br/>
+		10 secondes pour 3 joueurs simultanés, 7.5 secondes pour 4 joueurs, etc.<br/>
+	</li>
+</ul>
+<p>Bien que les modules individuels sont les plus intéressant à utiliser, ils nécessitent d’équiper tous les joueurs. Cela peut représenter un cout important en fonction du nombre de joueur. De ce fait, ces deux solutions complémentaires sont proposées.</p>
+<br/>
+<div width="100%" style="text-align:center;">
+	<iframe width="560" height="315" src="https://www.youtube.com/embed/17KVhMPjvKc" frameborder="0" allowfullscreen></iframe>
+</div>
+<br/>
+<p>
+	<h3>La station</h3>
+<p>
+Matériel nécessaire :<br/>
+<ul>
+	<li><a href="http://store.arduino.cc/product/A000066" target="_blank">1 Arduino Uno</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR2.TRC1.A0.H0.X16x4+lcd.TRS0&_nkw=16x4+lcd&_sacat=0" target="_blank">1 Ecran LCD 16x4</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.Xkeypad+3x4.TRS0&_nkw=keypad+3x4&_sacat=0" target="_blank">1 Keypad 3x4</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR2.TRC1.A0.H0.X5v+buzze.TRS0&_nkw=5v+buzzer&_sacat=0" target="_blank">1 Buzzer 5v</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1311.R1.TR11.TRC1.A0.H1.X433Mhz.TRS0&_nkw=433mhz+rf+transmitter+and+receiver&_sacat=0" target="_blank">1 Recepteur radio 433Mhz</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=mosfet+n+arduino&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xmosfet+irfz44n.TRS0&_nkw=mosfet+irfz44n&_sacat=0" target="_blank">3 Mosfet IRFZ44N</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=rgb+led+strip+1m+multicolor&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.A0.H0.Xrgb+led+strip+1m.TRS1&_nkw=rgb+led+strip+1m&_sacat=0" target="_blank">1 Bande de LED RGB (Attention à bien prendre une bande de led RGB et non pas à couleur unique)</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=2.2Kohm&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR2.TRC1.A0.H0.X2.2Kohm+resistance.TRS0&_nkw=2.2Kohm+resistance&_sacat=0" target="_blank">1 Résistance 2.2Kohm</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=screw+terminal&_sop=15&LH_BIN=1&_from=R40|R40|R40|R40|R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.A0.H0.Xscrew+terminal+2+positions&_nkw=screw+terminal+2+positions&_sacat=0" target="_blank">1 bornier à vis</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=pcb+arduino+prototype+shield&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xpcb+arduino+uno+prototype+shield.TRS0&_nkw=pcb+arduino+uno+prototype+shield&_sacat=0" target="_blank">1 Shield à souder PCB pour Arduino UNO</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR0.TRC0.H0.XHeader+Socket+Connector+Kit+Arduino.TRS5&_nkw=Header+Socket+Connector+Kit+Arduino&_sacat=0" target="_blank">Les sockets à souder pour le shield</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=UL+1007+26AWG&_from=R40|R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XUL+1007+26AWG+electronic+wire&_nkw=UL+1007+26AWG+electronic+wire&_sacat=0" target="_blank">Du fil éléctrique à souder</a></li>
+	<li>1 Fer à souder</li>
+	<li>De l'étain</li>
+</ul>
+</p>
+<p style="text-align:center;">
+	<a href="tuto/station-de-capture/images/photo_1.jpg" rel="shadowbox[realisations]"><img width="200" src="tuto/station-de-capture/images/photo_1.jpg" alt="Image" /></a>
+	<a href="tuto/station-de-capture/images/photo_2.jpg" rel="shadowbox[realisations]"><img width="200" src="tuto/station-de-capture/images/photo_2.jpg" alt="Image" /></a>
+</p>
+<p>Schéma électronique :</p>
+<img src="tuto/station-de-capture/images/station_bb.png"/>
+<br/>
+<br/>
+<br/>
+<p>
+	<h3>Les émetteurs</h3>
+</p>
+<p>
+Matériel nécessaire :<br/>
+<ul>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=breadboard+PCB&_sop=15&_from=R40&LH_BIN=1&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xbreadboard+PCB+5x7cm&_nkw=breadboard+PCB+5x7cm&_sacat=0" target="_blank">1 BreadBoard PCB</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_sacat=0&LH_BIN=1&_nkw=atmega328p-pu&_sop=15" target="_blank">1 Atmega 328p-pu</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=breadboard+PCB+5x7cm&_sop=15&_from=R40|R40&LH_BIN=1&_osacat=0&_from=R40&_trksid=p2045573.m570.l1311.R1.TR4.TRC1.A0.H1.X16Mhz&_nkw=16mhz+crystal&_sacat=0" target="_blank">1 quartz 16MHz</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=22pF&_sop=15&_from=R40|R40|R40|R40&LH_BIN=1&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR4.TRC1.A0.H0.X22pF+capacitor&_nkw=22pF+capacitor&_sacat=0" target="_blank">2 condensateurs 22pF</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=socket+jst+4pin&_sop=15&_from=R40|R40|R40|R40|R40|R40&LH_BIN=1&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xstep+down+5v+to+3.3v&_nkw=step+down+5v+to+3.3v&_sacat=0" target="_blank">1 convertisseur "step-down" 5v to 3.3v</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=stepdown+24v+to+5v&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xstepdown+24v+to+5v+buck.TRS1&_nkw=stepdown+24v+to+5v+buck&_sacat=0" target="_blank">1 convertisseur "step-down" 24-6v to 5v (Il faudra penser à le régler à 5V avec la vis)</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.Xsocket+CR123A+holder.TRS0&_nkw=socket+CR123A+holder&_sacat=0" target="_blank">2 Supports de pile CR123A</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1311.R1.TR11.TRC1.A0.H1.X433Mhz.TRS0&_nkw=433mhz+rf+transmitter+and+receiver&_sacat=0" target="_blank">1 Emetteur radio 433Mhz</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=switch+momentary+pcb&_sop=15&_from=R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.A0.H0.Xswitch+momentary+dip&_nkw=switch+momentary+dip&_sacat=0" target="_blank">1 bouton poussoir</a></li>
+	<li><a href="http://www.ebay.com/sch/i.html?_odkw=UL+1007+26AWG&_from=R40|R40|R40|R40|R40|R40&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XUL+1007+26AWG+electronic+wire&_nkw=UL+1007+26AWG+electronic+wire&_sacat=0" target="_blank">Du fil éléctrique à souder</a></li>
+	<li>1 fer à souder</li>
+	<li>De l'étain</li>
+</ul>
+<br/>
+<p>Schéma électronique :</p>
+<img src="tuto/station-de-capture/images/emetteur_bb.png"/>
+<br/>
+<div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/station-de-capture/data/Station2015_05_01.ino" method="POST">		<input type="hidden" id="file_tuto/station-de-capture/data/Station2015_05_01.ino" name="file"/>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/Station2015_05_01.ino').value='tuto/station-de-capture/data/Station2015_05_01.ino'; document.getElementById('form_tuto/station-de-capture/data/Station2015_05_01.ino').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-ino.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/Station2015_05_01.ino').value='tuto/station-de-capture/data/Station2015_05_01.ino'; document.getElementById('form_tuto/station-de-capture/data/Station2015_05_01.ino').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Code de la Station de capture</span>&nbsp;<span style="font-size:10px; color:#999999;">Source Arduino</span>		<span>21.73 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">12/07/2015 10H23</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/station-de-capture/data/station.fzz" method="POST">		<input type="hidden" id="file_tuto/station-de-capture/data/station.fzz" name="file"/>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/station.fzz').value='tuto/station-de-capture/data/station.fzz'; document.getElementById('form_tuto/station-de-capture/data/station.fzz').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-fzz.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/station.fzz').value='tuto/station-de-capture/data/station.fzz'; document.getElementById('form_tuto/station-de-capture/data/station.fzz').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Schéma électronique de la Station de capture</span>&nbsp;<span style="font-size:10px; color:#999999;">(Nécessite <a href='http://fritzing.org/home/'>Fritzing</a> pour l'ouvrir)</span>		<span>34.23 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">25/05/2015 13H34</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/station-de-capture/data/Library.rar" method="POST">		<input type="hidden" id="file_tuto/station-de-capture/data/Library.rar" name="file"/>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/Library.rar').value='tuto/station-de-capture/data/Library.rar'; document.getElementById('form_tuto/station-de-capture/data/Library.rar').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-rar.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/Library.rar').value='tuto/station-de-capture/data/Library.rar'; document.getElementById('form_tuto/station-de-capture/data/Library.rar').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Library (bibliothèques)</span>&nbsp;<span style="font-size:10px; color:#999999;">Fichiers .h et .cpp indispensables (Attention certaines bibliothèques ont été modifiées, il ne faut donc pas prendre les autres du web)</span>		<span>43.36 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">07/07/2015 22H15</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/station-de-capture/data/Emetteur.ino" method="POST">		<input type="hidden" id="file_tuto/station-de-capture/data/Emetteur.ino" name="file"/>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/Emetteur.ino').value='tuto/station-de-capture/data/Emetteur.ino'; document.getElementById('form_tuto/station-de-capture/data/Emetteur.ino').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-ino.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/Emetteur.ino').value='tuto/station-de-capture/data/Emetteur.ino'; document.getElementById('form_tuto/station-de-capture/data/Emetteur.ino').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Code de l'émetteur</span>&nbsp;<span style="font-size:10px; color:#999999;">Source Arduino (Voir ci-dessous pour le lien de génération de l'identifiant</a>)</span>		<span>1.5 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">12/10/2015 11H44</span>	</form></div><div style="border:1px solid #AAAAAA; padding: 4px; margin-top:2px;">	<form action="https://www.soft-r.fr/distributeur.php" id="form_tuto/station-de-capture/data/emetteur.fzz" method="POST">		<input type="hidden" id="file_tuto/station-de-capture/data/emetteur.fzz" name="file"/>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/emetteur.fzz').value='tuto/station-de-capture/data/emetteur.fzz'; document.getElementById('form_tuto/station-de-capture/data/emetteur.fzz').submit();" style="cursor:pointer;"><img src="images/extension_file/ico_large-fzz.png" style="vertical-align:-80%;"/></form>		<span onclick="document.getElementById('file_tuto/station-de-capture/data/emetteur.fzz').value='tuto/station-de-capture/data/emetteur.fzz'; document.getElementById('form_tuto/station-de-capture/data/emetteur.fzz').submit();" style="cursor:pointer; text-decoration:underline; font-size:14px; font-weight:bold; color:#333333;" target="_blank"> Schéma électronique de l'émetteur</span>&nbsp;<span style="font-size:10px; color:#999999;">(Nécessite <a href='http://fritzing.org/home/'>Fritzing</a> pour l'ouvrir)</span>		<span>32.73 Ko</span>		<br/>		<span style="font-size:10px; color:#999999;">25/05/2015 13H34</span>	</form></div><br/>
+<p>
+	Pour générer un identifiant unique pour votre émetteur (un identifiant par émetteur) <a href='index.php%3Fp=station-de-capture%252Fstation-de-capture_generateur.html' target='_blank'>cliquez ici</a>.</p><br/><br/>
+</p>
+<div class="fb-comments" data-href="http://www.soft-r.fr/index.php?p=station-de-capture" data-width="870" data-numposts="5" data-colorscheme="light"></div>							</article>
+						</div>
+                    </div>
+                </div>
+            </div>
+    </div>
+<footer class="art-footer">
+  <div class="art-footer-inner">
+<div style="position:relative;display:inline-block;padding-left:50px;padding-right:50px"><p><a href="index.php%3Fp=accueil.html">Accueil</a>|<a href="index.php%3Fp=station-de-capture.html#">Qui somme nous</a>|<a href="index.php%3Fp=contact.html">Nous contacter</a></p><p><br>L'équipement d'airsoft open source</p><br></div>
+    <p class="art-page-footer">
+        <span id="art-footnote-links">Concept proposé par l'équipe <a href="http://www.romeo-soft.fr/" target="_blank">Romeo-Soft</a></span>
+    </p>
+  </div>
+</footer>
+
+</div>
+
+
+</body></html>
